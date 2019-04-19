@@ -15,4 +15,4 @@ It has become essential these days to use data analytics in order to make better
 
 Data analytics has overpowered a lot of quality control systems within the financial sector. This includes the most prominent Six Sigma Program. When you don’t measure something accurately, regardless of it being the number of defects found in your production or your own weight, it can become incapable to be able to optimize data.
 
-Want to improve your business and how it functions? Try data analysis. Armed with all the various trends and information, you can be a great asset to a business. Take up data analytics courses and change the way you think
+Want to improve your business and how it functions? Try data analysis. Armed with all the various trends and information, you can be a great asset to a business. Take up [data analytics course](https://www.excelr.com/data-analytics-certification-training-course-in-bangalore/) and change the way you think
